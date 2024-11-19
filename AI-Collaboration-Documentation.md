@@ -77,3 +77,26 @@ You remember the moment when Kara saved Karna’s younger self. You feel the wei
 
 **<ins>Narrator (Kara):</ins>**  
 You and I—our destinies are now intertwined. Together, we can still set things right. But you must be careful... This world’s fate rests on your choices. I will guide you, but I cannot intervene directly. Trust your instincts, and remember: time is fragile, and every action you take ripples through it.
+
+_______________________________________________________________________________________
+
+## **Image Generation: **
+
+Image generation has been essential in helping me create immersive settings for my games. One of the main limitations of Twine, as a text-based game development tool, is that a game with only text doesn’t always offer the engaging experience players seek. Visual aesthetics are crucial for drawing players into the world of the game and enhancing their immersion. To address this, I began using ChatGPT as a tool to generate character references, adding depth and a visual dimension to the game.
+
+I began by developing the main antagonist, Narkas Killian, a dark archer who plays a significant role in the game's second half. I envisioned him with a look that embodied a darker, ominous presence, particularly for the final battle scene where he confronts his heroic counterpart. To gather inspiration for his design, I used ChatGPT to generate visual references of both the dark archer and the good warrior, aiming to create a striking contrast that would shape the character designs in the game.
+
+
+<ins> ### Input 1 </ins>
+
+“Make an image based on this story " Acting on pure instinct, you and Kunti reach for the shattered remains of your weapons. As your hands touch the broken pieces, a surge of energy courses through you both. In a brilliant flash, the fragments fuse together once more. In that instant, you and Kunti merge back into a single being—the Archer. This time, the fusion feels stronger, more complete. Your resolve burns brighter than ever, and your spirit remains unwavering. The power of unity fills every fiber of your being as the strength of both Karna and Kunti surges within you. With one final, desperate attempt, you release a powerful bolt of energy toward Narkas Killian. Light and dark collide mid-air, the two forces locked in a violent struggle. The sheer force of the clash sends shockwaves rippling through the world around you. Pouring all your strength into the attack, you, Kunti, and Karna focus everything into your arrow. The combined power of your souls’ surges forward, slowly but surely overpowering Killian’s dark energy. Inch by inch, his attack falters as your light pushes through the darkness, bending reality itself under the strain.”
+
+<ins> ## Output 1: </ins>
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/Character_1.png?raw=true)
+
+
+
+
+
+

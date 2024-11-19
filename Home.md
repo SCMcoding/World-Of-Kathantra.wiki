@@ -1,1 +1,1 @@
-Welcome to the World-Of-Kathantra wiki!
+(https://github.com/SCMcoding/World-Of-Kathantra/blob/master/World-Of-Kathantra-Banner.png?raw=true)

@@ -1,1 +1,1 @@
-(https://github.com/SCMcoding/World-Of-Kathantra/blob/master/World-Of-Kathantra-Banner.png?raw=true)
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/World-Of-Kathantra-Banner.png?raw=true)

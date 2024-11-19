@@ -4,7 +4,7 @@ Throughout my game development phase, the use of AI as a collaborative partner h
 
 When I began developing the interactive story for the game, I started with an original script. Below is the initial version of that script, showing what the story looked like before integrating it with AI.
 
-**Original Script Template:**
+<ins>**Original Script Template:**</ins>
 
 "Nagakara was sent to hunt Narkas Kaliyan, a future version of Karna who had stolen the Kathantra Orb from the Pillars of Heaven. This powerful artifact, created by the council of gods, was capable of shaping timelines by weaving together stories and destinies. Due to its immense power—capable of both creating and destroying worlds—it was heavily guarded. Nagakara confronted the dark archer to reclaim the orb. However, during the battle, the archer acquired an immensely powerful bow, shifting the fight into a random timeline—the present—during the events when Karna was visiting the temple. The clash tore a crack in the current timestream, causing irreversible damage. In a desperate move, the archer fired an arrow at his younger self, partially succeeding in his attempt to kill him. Kara, witnessing how the younger Karna's destiny was unfairly altered, chose to save him using the art of soul fusion. By merging the young boy's soul with that of another from a different world (the player), she was able to save his life. However, this act left Kara unable to transform into her dragon form."
 
@@ -14,3 +14,66 @@ When I began developing the interactive story for the game, I started with an or
 
 _**I requested the AI to help me fuse information from the first paragraph and the second paragraph together. The following is a product of that prompt.**_
 
+________________________________________________________________________________________________________
+
+# ## **Scene Description**
+
+---
+
+**Scene:**  
+You find yourself in a distorted realm, where the fabric of reality is torn. Flickering memories of different timelines swirl around you, warping the background into a disorienting mess. You feel an urgent need to understand what’s happening.
+
+---
+
+You call out, your voice breaking through the chaos.
+
+**<ins>Player:</ins>**  
+"Can you tell me everything that’s going on? I really need to know."
+
+---
+
+For a moment, silence. Then, a familiar voice—Kara—answers, her tone grave yet calm.
+
+**<ins>Narrator (Kara):</ins>**  
+The orb of creation, a dangerous relic, has been stolen from the temple. My lord, Geneshia, sent me to stop the dark cloaked figure who took it. But things... did not go as planned.
+
+---
+
+Suddenly, your vision shifts. You see a realm where time itself is broken, fragmented memories of different timelines flashing before your eyes. In the distance, a figure draped in shadow flies through the cracks in reality, a glowing orb in one hand and a familiar bow in the other.
+
+---
+
+**<ins>Player:</ins>**  
+"This must be what the girl was talking about..."
+
+---
+
+Your eyes widen as you spot something behind the dark figure—a massive dragon, powerful and determined, chasing after him through the cracks of time.
+
+**<ins>Narrator (Kara):</ins>**  
+What you’re seeing is the battle between me—my true form—and the one who stole the orb, Narkas Kaliyan. He’s from the future, a twisted version of Karna. He means to destroy entire timelines, including this one.
+
+---
+
+The scene before you unfolds as the cloaked archer grasps his bow, splitting it into two gleaming swords. With a dark chant, he unleashes an arc of energy toward the dragon. Kara narrowly dodges, but the blast strikes several timelines, erasing entire histories from existence.
+
+---
+
+You watch, heart pounding, as Narkas fuses his swords back into a bow and fires another powerful energy blast. Kara, now as the dragon, counters with her own attack, the forces meeting in a cataclysmic collision. The battlefield itself—caught between time and space—begins to crack, pulling both combatants into a new, altered timeline.
+
+**<ins>Narrator (Kara):</ins>**  
+The battle ended in a draw. But the damage was done. We were both pulled into this timeline, where you now stand. The timeline is unstable... fragile.
+
+---
+
+The images of the battle fade, leaving you standing in the present, but with the sense that everything around you is on the verge of collapse. Kara's voice echoes in your mind again, a mixture of warning and hope.
+
+**<ins>Narrator (Kara):</ins>**  
+As an outsider, you must sense it too—this world’s timeline is not stable. Narkas wants to erase it entirely. One wrong move, and he could destroy all of reality as we know it. But there’s still hope.
+
+---
+
+You remember the moment when Kara saved Karna’s younger self. You feel the weight of the soul fusion that binds you to this world, to Karna, and to the choices you now must make.
+
+**<ins>Narrator (Kara):</ins>**  
+You and I—our destinies are now intertwined. Together, we can still set things right. But you must be careful... This world’s fate rests on your choices. I will guide you, but I cannot intervene directly. Trust your instincts, and remember: time is fragile, and every action you take ripples through it.

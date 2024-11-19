@@ -16,7 +16,7 @@ _**I requested the AI to help me fuse information from the first paragraph and t
 
 ________________________________________________________________________________________________________
 
-## **Scene Description**
+## **Scene Description (The Following Content created in collaboration with CHAT GBT)**
 
 ---
 

@@ -1,3 +1,3 @@
 - [Home](Home)
 - [Page 2 Title](Page-2-Title)
-- [AI Collaboration Documentation](AI Collaboration Documentation)
+- [AI Collaboration Documentation](https://github.com/SCMcoding/World-Of-Kathantra/wiki/AI-Collaboration-Documentation)

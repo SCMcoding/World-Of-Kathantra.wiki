@@ -137,7 +137,9 @@ make it more hindu.
 <ins>**Output 4:**</ins>
 
 <div align="center">
+
 ![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/Character_4.png?raw=true)
+
 </div>
 
 

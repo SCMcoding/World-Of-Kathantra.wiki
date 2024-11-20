@@ -16,3 +16,14 @@ Disheartened but determined, Karna's fate takes a turn when he encounters the ca
 The world of The Archer's Journey explores the traditions and religious beliefs of its inhabitants, drawing heavily from Hindu origins. Central to their faith is the worship of a deity called Geneshia, inspired by the Hindu elephant god Ganesha. A grand temple dedicated to Geneshia stands as a significant cultural and spiritual landmark. This temple is unique in its role as a unifying space, where both nobles from Springstar Castle and peasants from the Village of the Golden Sun gather to worship together, despite their societal differences.
 
 In the story, the temple plays a vital role as a symbol of unity and a sacred space for reflection and worship. Its presence in the narrative is crucial, serving as a "call to action" location that sparks critical events and decisions, further underscoring its importance in both the world and the story of The Archer's Journey.
+
+## The Parallel Timeline of Kathantra: Origins and Impact
+
+
+The events of the world of Kathantra, also known as the Kathantra Timeline or the Parallel Timeline, were triggered by the aftermath of a cosmic battle. While the world of The Archer's Journey hints at magic and mystical forces, they had never been fully explored—until now. At the center of this narrative is the Orb of Kathantra, a powerful, reality-altering artifact housed in the Pillars of the Heavenly Realm, where the Council of Gods resides. This orb holds the capability to erase and rewrite timelines.
+
+The chaos begins when a mysterious dark archer, Narkas Killian, steals the orb. Consumed by the desire to erase his grim future, Narkas seeks to rewrite history to fit his desires. In response, Genesha, one of the Council of Gods, sends his messenger, Nagakara—also known as Kara the Dragon—to retrieve the orb. Their battle unfolds within the timestream, spilling into reality on the day before the pivotal events that lead Kunti and Karna to meet the princess.
+
+During this disruption, a version of Karna, who was offering prayers at the temple, becomes caught in the crossfire. To save him, Kara creates a vessel to host the soul of an outsider, Nira (the player), and fuses it with Karna, reviving him in the process. However, the battle and Karna’s condition result in a cascading change to the timeline. Kunti finds his younger brother in a comatose state and takes him home, unknowingly setting off a chain of events that diverges from the original timeline.
+
+Due to Karna's coma, the brothers miss the crucial encounter with the archer and princess that would have sparked their journey. This deviation creates a branching parallel timeline, reshaping their fates and the world of The Archer’s Journey.

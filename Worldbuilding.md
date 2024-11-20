@@ -48,6 +48,8 @@ The parallel world arc retains the same setting as the original script but expan
 
 ### Key Locations:
 
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/House.png?raw=true)
+
 **Kunti and Karna’s House:**
 * The starting point of the story and a key location for uncovering clues.
 * Located in the Village of the Golden Sun near the market district, the house reflects the brothers’ impoverished status.
@@ -60,6 +62,8 @@ The parallel world arc retains the same setting as the original script but expan
 * The marketplace serves as the primary source of income for many, making it a bustling yet cutthroat environment.
 
 **The Temple of Geneshia:**
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Temple%20Entrence.png?raw=true)
 
 * A sacred and neutral ground where social status is irrelevant.
 * Nobles and peasants alike gather to worship Geneshia, the god revered by all.

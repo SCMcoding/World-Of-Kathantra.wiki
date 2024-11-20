@@ -177,3 +177,63 @@ _This picture was the result of my repeated prompts. As I collaborated with AI, 
 
 
 
+# **Testing Scenario AI for Character Consistency**
+
+
+I set out to find an AI tool capable of maintaining consistency in character design, a challenge I’ve often encountered. My goal was to use a tool that could preserve the traits of characters created in ChatGPT while also helping me visualize their full bodies, including intricate details like the legs.
+
+After some research, I discovered Scenario AI—a powerful tool renowned for converting artwork into specific styles based on chosen templates. Its ability to produce consistent characters made it the perfect fit for my needs.
+
+On my first attempt, I tried creating a full-body depiction of the archer. Despite my efforts, I wasn’t able to achieve the desired result.
+
+Here’s a list of images I tried generating, based on the prompts I entered and the template image I created with ChatGPT:
+
+## Prompt Used:
+
+Full body of this character "Front view" 
+"Side View"
+"Back View"
+
+## Outputs:
+
+<div align="center">
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/Narkas_Failed_1.png?raw=true)
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/Narkas_Failed_2.png?raw=true)
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/Narkas_Failed_3.png?raw=true)
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/Narkas_Failed_4.png?raw=true)
+
+</div>
+
+
+## Prompt Used:
+
+Draw a full body portrait of this character as provided in the reference image.  incorporate front view, side view, and back view 
+
+## Outputs:
+
+
+<div align="center">
+
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/Narkas_Failed_5.png?raw=true)
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/Narkas_Failed_6.png?raw=true)
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/Narkas_Failed_7.png?raw=true)
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/Narkas_Failed_8.png?raw=true)
+
+</div>
+
+
+
+
+
+
+
+
+

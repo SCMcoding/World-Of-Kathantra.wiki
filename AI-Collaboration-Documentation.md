@@ -102,7 +102,7 @@ I began by developing the main antagonist, Narkas Killian, a dark archer who pla
 
 _I ended up with an initial image that didn't quite match my vision, so I decided to try again. This time, I added more specific details about how I wanted the character to look, refining my input to get closer to the desired outcome._
 
-<ins>Input 2<ins>
+<ins>**Input 2**<ins>
 
 “Make the archer more like a fused Hindu warrior of light in armor. narkas killian is wearing dark armor with Hindu like robes”
 

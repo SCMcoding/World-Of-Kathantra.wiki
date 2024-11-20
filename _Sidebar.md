@@ -1,3 +1,3 @@
 - [Home](Home)
-- [Unveiling the Depths of a Parallel Universe"](Worldbuilding)
+- [Unveiling the Depths of a Parallel Universe](Worldbuilding)
 - [AI Collaboration Documentation](https://github.com/SCMcoding/World-Of-Kathantra/wiki/AI-Collaboration-Documentation)

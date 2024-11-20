@@ -80,7 +80,7 @@ You and I—our destinies are now intertwined. Together, we can still set things
 
 _______________________________________________________________________________________
 
-<ins>## **Image Generation: **</ins>
+# **Image Generation:**
 
 Image generation has been essential in helping me create immersive settings for my games. One of the main limitations of Twine, as a text-based game development tool, is that a game with only text doesn’t always offer the engaging experience players seek. Visual aesthetics are crucial for drawing players into the world of the game and enhancing their immersion. To address this, I began using ChatGPT as a tool to generate character references, adding depth and a visual dimension to the game.
 

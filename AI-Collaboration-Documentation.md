@@ -78,6 +78,17 @@ You remember the moment when Kara saved Karna’s younger self. You feel the wei
 **<ins>Narrator (Kara):</ins>**  
 You and I—our destinies are now intertwined. Together, we can still set things right. But you must be careful... This world’s fate rests on your choices. I will guide you, but I cannot intervene directly. Trust your instincts, and remember: time is fragile, and every action you take ripples through it.
 
+
+I continued to utilize ChatGPT as a key tool in my story production. What began as a single fight scene gradually evolved into the foundation of an entirely new world. Although this world derives from the original script, brainstorming with AI has enabled me to expand and enrich the narrative in ways I hadn’t initially envisioned.
+
+While my project is heavily story-driven, I also needed to integrate it into Twine, a platform where storytelling becomes interactive. A story is essential to a game, but a game also tells the player’s story—shaped by their interactions, decisions, and progress within the world. These choices not only impact the people and environments around them but also lead to different endings, emphasizing the importance of player agency.
+
+To accommodate this, I began building the story around the number of choices and passages required for the game. I sketched out ideas and documented my original script drafts. Collaborating with ChatGPT proved invaluable for refining my grammar, enhancing dialogue, and infusing characters with emotional depth I hadn’t initially considered.
+
+Emotions play a critical role in influencing player decisions. A character’s actions and reactions can guide players toward choices that evoke happiness, sadness, or even moral dilemmas. ChatGPT’s ability to collaborate and expand on these emotional nuances has elevated my story, allowing it to resonate more deeply with players and reach new creative heights.
+
+
+
 _______________________________________________________________________________________
 
 # **Image Generation:**

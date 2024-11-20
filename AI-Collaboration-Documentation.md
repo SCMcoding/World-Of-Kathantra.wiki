@@ -249,7 +249,9 @@ _The final image from the AI generations ultimately became the template for Kara
 
 
 <div align="center"> 
-![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/Create_Kara_4.png?raw=true) 
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/Create_Kara_4.png?raw=true)
+
 </div>
 
 

@@ -61,14 +61,16 @@ The parallel world arc retains the same setting as the original script but expan
 * Vendors must reserve spots in advance, as latecomers often find no space to sell their merchandise.
 * The marketplace serves as the primary source of income for many, making it a bustling yet cutthroat environment.
 
-**The Temple of Geneshia:**
 
 ![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Temple%20Entrence.png?raw=true)
+
+**The Temple of Geneshia:**
 
 * A sacred and neutral ground where social status is irrelevant.
 * Nobles and peasants alike gather to worship Geneshia, the god revered by all.
 * This ancient temple is a symbol of unity and plays a pivotal role in the story.
 * It is the site of the battle that split the timeline and houses the rift threatening to engulf the parallel world.
+
 
 
 

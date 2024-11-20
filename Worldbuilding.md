@@ -31,7 +31,11 @@ In the story, the temple plays a vital role as a symbol of unity and a sacred sp
 
 The events of the world of Kathantra, also known as the Kathantra Timeline or the Parallel Timeline, were triggered by the aftermath of a cosmic battle. While the world of The Archer's Journey hints at magic and mystical forces, they had never been fully explored—until now. At the center of this narrative is the Orb of Kathantra, a powerful, reality-altering artifact housed in the Pillars of the Heavenly Realm, where the Council of Gods resides. This orb holds the capability to erase and rewrite timelines.
 
-The chaos begins when a mysterious dark archer, Narkas Killian, steals the orb. Consumed by the desire to erase his grim future, Narkas seeks to rewrite history to fit his desires. In response, Genesha, one of the Council of Gods, sends his messenger, Nagakara—also known as Kara the Dragon—to retrieve the orb. Their battle unfolds within the timestream, spilling into reality on the day before the pivotal events that lead Kunti and Karna to meet the princess.
+The chaos begins when a mysterious dark archer, Narkas Killian, steals the orb. Consumed by the desire to erase his grim future, Narkas seeks to rewrite history to fit his desires. In response, Genesha, one of the Council of Gods, sends his messenger, Nagakara—also known as Kara the Dragon—to retrieve the orb. 
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Kara_Narkas_Defend-min.png?raw=true)
+
+Their battle unfolds within the timestream, spilling into reality on the day before the pivotal events that lead Kunti and Karna to meet the princess.
 
 During this disruption, a version of Karna, who was offering prayers at the temple, becomes caught in the crossfire. To save him, Kara creates a vessel to host the soul of an outsider, Nira (the player), and fuses it with Karna, reviving him in the process. However, the battle and Karna’s condition result in a cascading change to the timeline. Kunti finds his younger brother in a comatose state and takes him home, unknowingly setting off a chain of events that diverges from the original timeline.
 

@@ -78,6 +78,7 @@ You remember the moment when Kara saved Karna’s younger self. You feel the wei
 **<ins>Narrator (Kara):</ins>**  
 You and I—our destinies are now intertwined. Together, we can still set things right. But you must be careful... This world’s fate rests on your choices. I will guide you, but I cannot intervene directly. Trust your instincts, and remember: time is fragile, and every action you take ripples through it.
 
+## Expanding Kathantra: Storytelling and Game Design with AI:
 
 I continued to utilize ChatGPT as a key tool in my story production. What began as a single fight scene gradually evolved into the foundation of an entirely new world. Although this world derives from the original script, brainstorming with AI has enabled me to expand and enrich the narrative in ways I hadn’t initially envisioned.
 

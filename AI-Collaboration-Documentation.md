@@ -106,7 +106,7 @@ _I ended up with an initial image that didn't quite match my vision, so I decide
 
 “Make the archer more like a fused Hindu warrior of light in armor. narkas killian is wearing dark armor with Hindu like robes”
 
-<ins>Output 2</<ins>
+<ins> **Output 2** <ins>
 
 <div align="center">
 

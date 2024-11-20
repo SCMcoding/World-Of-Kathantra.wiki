@@ -4,6 +4,8 @@ Throughout my game development phase, the use of AI as a collaborative partner h
 
 When I began developing the interactive story for the game, I started with an original script. Below is the initial version of that script, showing what the story looked like before integrating it with AI.
 
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Item_Old_Book.png?raw=true)
+
 <ins>**Original Script Template:**</ins>
 
 "Nagakara was sent to hunt Narkas Kaliyan, a future version of Karna who had stolen the Kathantra Orb from the Pillars of Heaven. This powerful artifact, created by the council of gods, was capable of shaping timelines by weaving together stories and destinies. Due to its immense power—capable of both creating and destroying worlds—it was heavily guarded. Nagakara confronted the dark archer to reclaim the orb. However, during the battle, the archer acquired an immensely powerful bow, shifting the fight into a random timeline—the present—during the events when Karna was visiting the temple. The clash tore a crack in the current timestream, causing irreversible damage. In a desperate move, the archer fired an arrow at his younger self, partially succeeding in his attempt to kill him. Kara, witnessing how the younger Karna's destiny was unfairly altered, chose to save him using the art of soul fusion. By merging the young boy's soul with that of another from a different world (the player), she was able to save his life. However, this act left Kara unable to transform into her dragon form."

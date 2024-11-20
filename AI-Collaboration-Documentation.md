@@ -93,10 +93,10 @@ I began by developing the main antagonist, Narkas Killian, a dark archer who pla
 
 <ins> ## Output 1: </ins>
 
+<div align="center">
+
 ![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/Character_1.png?raw=true)
 
-
-
-
+</div>
 
 

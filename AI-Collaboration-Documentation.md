@@ -114,6 +114,47 @@ _I ended up with an initial image that didn't quite match my vision, so I decide
 
 </div>
 
-<ins>ChatGBT:</ins> “Here is the dramatic image featuring a fused Hindu warrior of light facing off against Narkas Killian. The two forces of light and dark collide in an intense battle, with reality bending under the strain of their clash. Let me know if you'd like any further adjustments!”
+<ins>**ChatGBT:**</ins> “Here is the dramatic image featuring a fused Hindu warrior of light facing off against Narkas Killian. The two forces of light and dark collide in an intense battle, with reality bending under the strain of their clash. Let me know if you'd like any further adjustments!”
 
 _I wasn’t satisfied with this image either so I decided to include the types of clothes a dark archer might wear. I initially thought what the villain would wear would resemble something hindu like to match our production while also concealing his face. So, I decided to see if the ai could help me incorporate my new ideas into one drawing. _
+
+<ins>**Input 3**</ins>
+
+“Narkas Killian is wearing a dark knight Hindu armor. The archer is wearing a white variant of hat armor. think of samurai armors fused with Hindu culture. with cloaks”
+
+<ins> **Output 3:** </ins>
+
+<div align="center">
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/Character_3.png?raw=true)
+</div>
+
+<ins>**ChatGBT:**</ins> “Here is the new image featuring the two warriors—Narkas Killian and the fused archer—dressed in samurai-inspired Hindu armor with flowing cloaks. Narkas wears dark armor symbolizing darkness and destruction, while the archer dons a white version representing light and purity. Both stand in a dramatic, mystical landscape, their powers clashing in a battle of light versus darkness. The atmosphere is intense, filled with swirling energy and magic. Let me know how this works for your vision!”
+
+<ins>**Input 4:**</ins>
+
+make it more hindu.
+
+<ins>**Output 4:**</ins>
+
+<div align="center">
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/Character_4.png?raw=true)
+</div>
+
+
+<ins>**ChatGBT:**</ins> Here is the new image of the battle between the fused archer and Narkas Killian, both in Hindu-inspired armor. The archer wears a white version, symbolizing light, while Narkas Killian is clad in dark armor representing darkness. The clash of light and dark creates a powerful visual impact. Let me know if you'd like any further adjustments!
+
+<ins>**Input 5:**</ins>
+Make a similar image for this “You raise your weapon in a desperate attempt to block Narkas’s attack, but it’s futile. With one swift strike, he slices your weapon in half, the force of the blow separating you and Kunti once more. Horror fills your chest as you watch Narkas, the Dark Archer, charging his bow. The power radiating from it is unlike anything you've faced before—thousands of times stronger than his previous attacks. Reality itself shatters around him, time fracturing as if the very fabric of existence is bending to his will. Narkas’s eyes burn with fury as he aims the arrow directly at you, seemingly oblivious to the destruction he’s unleashing upon the timeline. Narkas (coldly): "You could have lived a happier life, Karna. But because of your selfishness, you chose to meddle with forces far beyond your understanding—forces that will affect countless lives."
+
+
+<ins>**Output 5**</ins>
+
+<div align="center">
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/Character_5.png?raw=true)
+
+</div>
+
+
+
+

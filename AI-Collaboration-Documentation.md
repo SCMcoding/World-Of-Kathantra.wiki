@@ -100,3 +100,23 @@ I began by developing the main antagonist, Narkas Killian, a dark archer who pla
 </div>
 
 
+_I ended up with an initial image that didn't quite match my vision, so I decided to try again. This time, I added more specific details about how I wanted the character to look, refining my input to get closer to the desired outcome._
+
+<ins>**## Input 2**</<ins>
+
+“Make the archer more like a fused Hindu warrior of light in armor. narkas killian is wearing dark armor with Hindu like robes”
+
+<ins>**## Output 2**</<ins>
+
+<div align="center">
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/Character_2.png?raw=true)
+
+</div>
+
+<ins>**ChatGBT:**</ins> “Here is the dramatic image featuring a fused Hindu warrior of light facing off against Narkas Killian. The two forces of light and dark collide in an intense battle, with reality bending under the strain of their clash. Let me know if you'd like any further adjustments!”
+
+_I wasn’t satisfied with this image either so I decided to include the types of clothes a dark archer might wear. I initially thought what the villain would wear would resemble something hindu like to match our production while also concealing his face. So, I decided to see if the ai could help me incorporate my new ideas into one drawing. _
+
+
+

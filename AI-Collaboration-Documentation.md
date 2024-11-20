@@ -125,7 +125,10 @@ _I wasn’t satisfied with this image either so I decided to include the types o
 <ins> **Output 3:** </ins>
 
 <div align="center">
+
 ![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/Character_3.png?raw=true)
+
+
 </div>
 
 <ins>**ChatGBT:**</ins> “Here is the new image featuring the two warriors—Narkas Killian and the fused archer—dressed in samurai-inspired Hindu armor with flowing cloaks. Narkas wears dark armor symbolizing darkness and destruction, while the archer dons a white version representing light and purity. Both stand in a dramatic, mystical landscape, their powers clashing in a battle of light versus darkness. The atmosphere is intense, filled with swirling energy and magic. Let me know how this works for your vision!”
@@ -136,7 +139,11 @@ make it more hindu.
 
 <ins>**Output 4:**</ins>
 
+<div align="center">
+
 ![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/Character_4.png?raw=true)
+
+</div>
 
 
 <ins>**ChatGBT:**</ins> Here is the new image of the battle between the fused archer and Narkas Killian, both in Hindu-inspired armor. The archer wears a white version, symbolizing light, while Narkas Killian is clad in dark armor representing darkness. The clash of light and dark creates a powerful visual impact. Let me know if you'd like any further adjustments!

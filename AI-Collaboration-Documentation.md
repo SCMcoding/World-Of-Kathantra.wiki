@@ -241,16 +241,17 @@ _However, the results took an unexpected turn. The AI generated a character that
 
 ![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/Creata_Kara_2.png?raw=true)
 
-https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/Create_Kara_3.png?raw=true
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/Create_Kara_3.png?raw=true)
 
 </div>
 
-
-
-![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/Create_Kara_4.png?raw=true)
-
-
 _The final image from the AI generations ultimately became the template for Kara, a pivotal supporting character in my game and story. Kara not only plays a crucial role in the narrative but also stands as the very character who battles against the archer I have been striving to create._
+
+
+<div align="center"> ![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/Create_Kara_4.png?raw=true) </div>
+
+
+
 
 
 

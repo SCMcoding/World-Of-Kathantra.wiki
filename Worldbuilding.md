@@ -1,4 +1,5 @@
 
+## Exploring Kathantra: Its Ties to the Original Script of The Archer's Journey
 
 The world of Kathantra serves as a prequel to Episode One of The Archer's Journey, a Wayang shadow puppet production at City Tech. The original story introduces two brothers, Kunti (the elder) and Karna, born into poverty in the Village of the Golden Sun, a struggling settlement nestled on Dragon's Peak.
 

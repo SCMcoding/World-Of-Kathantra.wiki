@@ -41,3 +41,31 @@ Their battle unfolds within the timestream, spilling into reality on the day bef
 During this disruption, a version of Karna, who was offering prayers at the temple, becomes caught in the crossfire. To save him, Kara creates a vessel to host the soul of an outsider, Nira (the player), and fuses it with Karna, reviving him in the process. However, the battle and Karna’s condition result in a cascading change to the timeline. Kunti finds his younger brother in a comatose state and takes him home, unknowingly setting off a chain of events that diverges from the original timeline.
 
 Due to Karna's coma, the brothers miss the crucial encounter with the archer and princess that would have sparked their journey. This deviation creates a branching parallel timeline, reshaping their fates and the world of The Archer’s Journey.
+
+## Key Locations in the Parallel World of Kathantra
+
+The parallel world arc retains the same setting as the original script but expands on the architecture and previously underexplored locations. These enhanced environments play a crucial role in guiding the player through their journey.
+
+### Key Locations:
+
+**Kunti and Karna’s House:**
+* The starting point of the story and a key location for uncovering clues.
+* Located in the Village of the Golden Sun near the market district, the house reflects the brothers’ impoverished status.
+* Its worn-down, deteriorating condition symbolizes their struggle as peasants barely able to afford basic repairs.
+
+**The Marketplace:**
+
+* A crowded and competitive space where peasants sell their goods.
+* Vendors must reserve spots in advance, as latecomers often find no space to sell their merchandise.
+* The marketplace serves as the primary source of income for many, making it a bustling yet cutthroat environment.
+
+**The Temple of Geneshia:**
+
+* A sacred and neutral ground where social status is irrelevant.
+* Nobles and peasants alike gather to worship Geneshia, the god revered by all.
+* This ancient temple is a symbol of unity and plays a pivotal role in the story.
+* It is the site of the battle that split the timeline and houses the rift threatening to engulf the parallel world.
+
+
+
+

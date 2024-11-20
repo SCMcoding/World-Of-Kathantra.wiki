@@ -230,6 +230,13 @@ Draw a full body portrait of this character as provided in the reference image. 
 </div>
 
 
+_After numerous failed attempts with Scenario AI, I struggled to generate the desired image of the archer. The AI's inability to produce a full-body depiction based on the provided template, along with unnecessary alterations to the character, led to repeated setbacks. To address this, I decided to include the full image—background and all—without cropping anything, hoping this would help the AI render the complete character._
+
+_However, the results took an unexpected turn. The AI generated a character that, while outside the instructions I had given, surprisingly aligned in ways I hadn’t anticipated. This new character fit seamlessly into the storyline, adding an intriguing and unforeseen element to the narrative._
+
+
+
+_The final image from the AI generations ultimately became the template for Kara, a pivotal supporting character in my game and story. Kara not only plays a crucial role in the narrative but also stands as the very character who battles against the archer I have been striving to create._
 
 
 

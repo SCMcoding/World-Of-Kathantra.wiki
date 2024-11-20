@@ -161,5 +161,19 @@ Make a similar image for this “You raise your weapon in a desperate attempt to
 </div>
 
 
+<ins>**Input 6:**</ins> keep the image consistent with the last image you generated
+
+<ins>**Output:**</ins>
+<ins>**ChatGBT:**</ins> Here is the image depicting the intense battle between Narkas Killian, clad in dark knight Hindu-inspired armor, and the protagonist, wearing a white variant of that armor. The clash is dramatic, with the reality around them shattering under the force of their confrontation. Let me know if you'd like further modifications or more details!
+
+<div align="center">
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/Character_6.png?raw=true)
+
+</div>
+
+
+_This picture was the result of my repeated prompts. As I collaborated with AI, it transformed my words into visual representations, helping me bring my ideas to life. Through prompt engineering and experimenting with different ways to visualize a scene—even incorporating parts of my script into the AI—I gradually arrived at the desired image for my main protagonist. This picture inspired me to draw the dark archer’s full body, so I could use it as a sprite._
+
 
 

@@ -9,7 +9,7 @@ Disheartened but determined, Karna's fate takes a turn when he encounters the ca
 
 
 
-**## The Sacred Temple: Unity and Purpose in The Archer's Journey**
+## The Sacred Temple: Unity and Purpose in The Archer's Journey
 
 
 The world of The Archer's Journey explores the traditions and religious beliefs of its inhabitants, drawing heavily from Hindu origins. Central to their faith is the worship of a deity called Geneshia, inspired by the Hindu elephant god Ganesha. A grand temple dedicated to Geneshia stands as a significant cultural and spiritual landmark. This temple is unique in its role as a unifying space, where both nobles from Springstar Castle and peasants from the Village of the Golden Sun gather to worship together, despite their societal differences.

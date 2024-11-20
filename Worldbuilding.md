@@ -33,6 +33,7 @@ The events of the world of Kathantra, also known as the Kathantra Timeline or th
 
 The chaos begins when a mysterious dark archer, Narkas Killian, steals the orb. Consumed by the desire to erase his grim future, Narkas seeks to rewrite history to fit his desires. In response, Genesha, one of the Council of Gods, sends his messenger, Nagakara—also known as Kara the Dragon—to retrieve the orb. 
 
+
 ![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Kara_Narkas_Defend-min.png?raw=true)
 
 Their battle unfolds within the timestream, spilling into reality on the day before the pivotal events that lead Kunti and Karna to meet the princess.

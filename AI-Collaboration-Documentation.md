@@ -270,6 +270,20 @@ _The final image from the AI generations ultimately became the template for Kara
 
 
 
+While collaborating with artificial intelligence offers numerous benefits, AI is not without its flaws. Consistency in output often requires prompt engineering and significant human input. I find an intriguing parallel between the human mind and AI—both rely on experiences to learn and improve. For artificial intelligence, this learning comes from data input, which refines its results over time.
+
+<div align="center">
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Fusion_Archer.png?raw=true)
+
+</div>
+
+This realization became particularly evident during the creation of a specific character. Allow me to introduce Aurikta, The Veilbreaker—the light counterpart to the dark archer, Narkas Killian, and a fusion of the two brothers. Aurikta serves as a thematic foil to the antagonist of the game, reflected in his design. His clothing mirrors Narkas Killian’s style, yet incorporates subtle differences to emphasize their opposing roles.
+
+During Aurikta’s development, I encountered a challenge: AI’s inconsistency. While a single generation might produce a perfect template, subsequent attempts often resulted in style deviations, particularly in clothing design. To address this, I ran multiple prompt generations, iteratively refining the character’s design to align with the intended vision. This process highlighted the collaborative nature of working with AI—it requires patience, experimentation, and careful guidance to achieve an accurate and cohesive result.
+
+Below, I’ve included several generations used in this collaborative effort to perfect Aurikta’s character.
+
 
 
 

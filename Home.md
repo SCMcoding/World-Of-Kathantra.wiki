@@ -1,6 +1,6 @@
 ![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/World-Of-Kathantra-Banner.png?raw=true)
 
-https://eriol-earthart.itch.io/world-of-kathanra
+[World of Kathanra](https://eriol-earthart.itch.io/world-of-kathanra)
 
 Kathantra is a text-based adventure game developed with Twine. Set in a parallel timeline to our Javanese shadow puppet production, The Archer’s Journey, this immersive story places you in the shoes of Karna, a traveler in the enigmatic Springstar Village.
 

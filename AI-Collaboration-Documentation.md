@@ -285,9 +285,9 @@ During Aurikta’s development, I encountered a challenge: AI’s inconsistency.
 
 Below, I’ve included several generations used in this collaborative effort to perfect Aurikta’s character.
 
-### Prompt 1: create a contrast. good version of the dark archer
+Prompt 1: create a contrast. good version of the dark archer
 
-### CHATGBT Output 1: Here is the drawing of the "good version" of the dark archer, maintaining the contrasting design elements while reflecting a noble and lighter appearance. Let me know if you need further adjustments or additional details!
+<ins>CHATGBT Output 1:</ins> Here is the drawing of the "good version" of the dark archer, maintaining the contrasting design elements while reflecting a noble and lighter appearance. Let me know if you need further adjustments or additional details!
 
 ![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/GoodArcher-1.png?raw=true)
 

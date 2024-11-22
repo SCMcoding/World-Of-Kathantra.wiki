@@ -285,15 +285,29 @@ During Aurikta’s development, I encountered a challenge: AI’s inconsistency.
 
 Below, I’ve included several generations used in this collaborative effort to perfect Aurikta’s character.
 
-Prompt 1: create a contrast. good version of the dark archer
+<ins>**Prompt 1:**</ins> create a contrast. good version of the dark archer
 
-<ins>CHATGBT Output 1:</ins> Here is the drawing of the "good version" of the dark archer, maintaining the contrasting design elements while reflecting a noble and lighter appearance. Let me know if you need further adjustments or additional details!
+<ins>**CHATGBT Output 1:**</ins> Here is the drawing of the "good version" of the dark archer, maintaining the contrasting design elements while reflecting a noble and lighter appearance. Let me know if you need further adjustments or additional details!
+
+<div align="center">
 
 ![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/GoodArcher-1.png?raw=true)
 
+</div>
 
+<ins>**Prompt 2:**</ins> Make it green. incorporate Javanese style
 
+<ins>**CHATGBT Output 2:**</ins> Here is the green, Javanese-inspired "good version" of the dark archer character, with intricate details and ornate designs. Let me know if you need any further adjustments or additions!
 
+<div align="center">
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/GoodArcher-2.png?raw=true)
+</div>
 
+<ins>**Prompt 3:**</ins> He is a male archer. also cover the face with a helmet.
 
+<ins>**CHATGBT Output 3:**</ins> Here is the full-body drawing of the male "good version" of the dark archer, incorporating Javanese-inspired elements and a helmet. Let me know if there are any additional refinements or further details you'd like to add!
+
+<div align="center">
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/GoodArcher-3.png?raw=true)
+</div>
 

@@ -1,7 +1,9 @@
-## Nagakara The Heavenly Dragon 
+
 
 
 <div align="center">
+
+## Nagakara The Heavenly Dragon 
 
 ![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Kara-4-Wings.png?raw=true)
 
@@ -11,3 +13,21 @@
 _**Nagakara (Kara)**, the Heavenly Dragon, is a legendary supporting character in the **World of Kathantra**. As Geneshia's divine messenger, she oversees the timeline and provides crucial support throughout the story. Disguised in her human form, Nagakara appears whenever necessary, offering essential items and key information to aid the protagonists on their journey._
 
 _Her immunity to changes in the timeline makes her a constant in the ever-shifting world, acting as a "bookmark" for events across branching realities. This unique connection ties the timeline of Kathantra to the original world of **The Archer's Journey**. With the power to wield the weapons of the Seven Fallen Heroes, Nagakara plays an active and vital role in the unfolding narrative._
+
+
+<div align="center">
+
+## Narkas Killian, The Dark Archer
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Narkas_Darkness_Blast.png?raw=true)
+
+</div>
+
+
+
+
+Narkas Killian, the Dark Archer, is a mysterious and formidable warrior of darkness from a future timeline, 20 years ahead. Armed with the Dark Vija, a bow of unparalleled power, he launches a daring raid on the Council of Gods, seizing an artifact capable of altering timelines. This act sparks a clash with Nagakara, causing a rift in the timeline and altering the destinies of Kunti and Karna from the original tale.
+
+Specializing in a unique martial style, Narkas channels deep emotions like hatred and sorrow into powerful forbidden techniques. These techniques not only amplify his combat abilities but also infuse his weapons with a dangerous, glowing aura. His aura manipulation and mastery of these dark moves make him an opponent of immense threat.
+
+Narkas carries an intense resentment and an enigmatic connection to Karna, hinting at a deeper, unrevealed story. His actions and motives remain cloaked in darkness, driving the conflict and shaping the chaos within the fractured timeline.

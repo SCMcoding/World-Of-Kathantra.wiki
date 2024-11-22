@@ -47,6 +47,6 @@ _Narkas carries an intense resentment and an enigmatic connection to Karna, hint
 
 
 
-Aurikta, the Veilbreaker, is a warrior born from an extraordinary fusion of willpower and courage. Manifested through an unbreakable bond, he wields the Vija, a legendary bow of immense power said to rival the dark and ominous Dark Vija. As the embodiment of unity and resolve, Aurikta emerges to stand against the looming shadows threatening to unravel his world.
+_Aurikta, the Veilbreaker, is a warrior born from an extraordinary fusion of willpower and courage. Manifested through an unbreakable bond, he wields the Vija, a legendary bow of immense power said to rival the dark and ominous Dark Vija. As the embodiment of unity and resolve, Aurikta emerges to stand against the looming shadows threatening to unravel his world._
 
-With the Vija in hand, a weapon infused with the strength of his creators, he faces a relentless adversary whose growing darkness tests the limits of his power and determination. Each confrontation not only challenges his might but also the profound bond that gives him life, as Aurikta stands as a radiant force against the encroaching void.
+_With the Vija in hand, a weapon infused with the strength of his creators, he faces a relentless adversary whose growing darkness tests the limits of his power and determination. Each confrontation not only challenges his might but also the profound bond that gives him life, as Aurikta stands as a radiant force against the encroaching void._

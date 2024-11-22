@@ -31,3 +31,22 @@ _Narkas Killian, the Dark Archer, is a mysterious and formidable warrior of dark
 _Specializing in a unique martial style, Narkas channels deep emotions like hatred and sorrow into powerful forbidden techniques. These techniques not only amplify his combat abilities but also infuse his weapons with a dangerous, glowing aura. His aura manipulation and mastery of these dark moves make him an opponent of immense threat._
 
 _Narkas carries an intense resentment and an enigmatic connection to Karna, hinting at a deeper, unrevealed story. His actions and motives remain cloaked in darkness, driving the conflict and shaping the chaos within the fractured timeline._
+
+
+
+
+<div align="center">
+
+## Aurikta, the Veilbreaker
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Fusion_Archer.png?raw=true)
+
+
+
+</div>
+
+
+
+Aurikta, the Veilbreaker, is a warrior born from an extraordinary fusion of willpower and courage. Manifested through an unbreakable bond, he wields the Vija, a legendary bow of immense power said to rival the dark and ominous Dark Vija. As the embodiment of unity and resolve, Aurikta emerges to stand against the looming shadows threatening to unravel his world.
+
+With the Vija in hand, a weapon infused with the strength of his creators, he faces a relentless adversary whose growing darkness tests the limits of his power and determination. Each confrontation not only challenges his might but also the profound bond that gives him life, as Aurikta stands as a radiant force against the encroaching void.

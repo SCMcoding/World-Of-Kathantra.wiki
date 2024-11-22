@@ -1,5 +1,5 @@
 
-
+The world of Kathantra introduces a mix of returning characters from The Archer’s Journey alongside new, game-exclusive figures and supporting characters from the Parallel Timeline Arc.
 
 <div align="center">
 

@@ -26,8 +26,8 @@ _Her immunity to changes in the timeline makes her a constant in the ever-shifti
 
 
 
-Narkas Killian, the Dark Archer, is a mysterious and formidable warrior of darkness from a future timeline, 20 years ahead. Armed with the Dark Vija, a bow of unparalleled power, he launches a daring raid on the Council of Gods, seizing an artifact capable of altering timelines. This act sparks a clash with Nagakara, causing a rift in the timeline and altering the destinies of Kunti and Karna from the original tale.
+_Narkas Killian, the Dark Archer, is a mysterious and formidable warrior of darkness from a future timeline, 20 years ahead. Armed with the Dark Vija, a bow of unparalleled power, he launches a daring raid on the Council of Gods, seizing an artifact capable of altering timelines. This act sparks a clash with Nagakara, causing a rift in the timeline and altering the destinies of Kunti and Karna from the original tale._
 
-Specializing in a unique martial style, Narkas channels deep emotions like hatred and sorrow into powerful forbidden techniques. These techniques not only amplify his combat abilities but also infuse his weapons with a dangerous, glowing aura. His aura manipulation and mastery of these dark moves make him an opponent of immense threat.
+_Specializing in a unique martial style, Narkas channels deep emotions like hatred and sorrow into powerful forbidden techniques. These techniques not only amplify his combat abilities but also infuse his weapons with a dangerous, glowing aura. His aura manipulation and mastery of these dark moves make him an opponent of immense threat._
 
-Narkas carries an intense resentment and an enigmatic connection to Karna, hinting at a deeper, unrevealed story. His actions and motives remain cloaked in darkness, driving the conflict and shaping the chaos within the fractured timeline.
+_Narkas carries an intense resentment and an enigmatic connection to Karna, hinting at a deeper, unrevealed story. His actions and motives remain cloaked in darkness, driving the conflict and shaping the chaos within the fractured timeline._

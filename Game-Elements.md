@@ -1,1 +1,5 @@
-TBA
+The primary objective of this game is to encourage exploration and discovery, immersing players in the unknown world around them. Players assume the role of a character with no prior knowledge of their backstory or the world's history. Instead of being given direct explanations, players are motivated to uncover the narrative by exploring the map. As they navigate the environment, they can discover items that reveal hints and details about the world, which can be stored in their inventory and used strategically later in the game.
+
+The game features a unique "Experience System," which serves multiple purposes: it functions as a health bar, currency, and energy reserve. Players can use experience points to purchase items that may prove valuable later in their journey. The system also governs combat mechanics, with each move consuming a portion of the player's experience points. Experience points are earned by completing tasks and discovering items, adding a layer of strategy to resource management.
+
+However, running out of experience points comes with dire consequences—without them, players will perish in the game. This dynamic creates a balance between risk and reward, pushing players to make thoughtful decisions as they uncover the secrets of the game's world.

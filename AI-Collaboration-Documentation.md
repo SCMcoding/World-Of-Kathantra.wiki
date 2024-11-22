@@ -357,4 +357,312 @@ Below, I’ve included several generations used in this collaborative effort to 
 
 </div>
 
+<ins>**Prompt 8:**</ins> try this character 
+
+<ins>**CHATGBT Output 8:**</ins> I can use this reference to create a detailed character drawing that matches this style. I'll work on generating a version based on the look of this character, keeping the key design elements like the ornate patterns, green color palette, and the helmet.
+
+<div align="center">
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/GoodArcher-8(Failed).png?raw=true)
+
+</div>
+
+
+<ins>**Prompt 9:**</ins> (Template Image Used)
+
+<ins>**CHATGBT Output 9:**</ins> It seems you want to use this specific design as the primary reference for creating the character. I'll focus on replicating the details, patterns, colors, and style as shown in this design. Let me start generating the image based on this.
+
+Here is the completed full-body drawing of the male "good version" of the dark archer, incorporating Javanese-inspired elements and detailed patterns. Let me know if there are any other changes or details you'd like to refine
+
+<div align="center">
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/GoodArcher-9.png?raw=true)
+
+</div>
+
+<ins>**Prompt 10:**</ins> Try again
+
+<ins>**CHATGBT Output 10:**</ins> Here is the full-body drawing of the male "good version" of the dark archer, incorporating Javanese-inspired elements and maintaining the detailed style. Let me know if there are any additional adjustments or changes you'd like to make!
+
+<div align="center">
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/GoodArcher-9.png?raw=true)
+
+</div>
+
+<ins>**Prompt 11:**</ins> keep helmet
+
+<ins>**CHATGBT Output 11:**</ins> Here is the updated full-body drawing of the male "good version" of the dark archer, incorporating the helmet and detailed Javanese-inspired elements. Let me know if there are any other adjustments you'd like to make!
+
+<div align="center">
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/GoodArcher-11.png?raw=true)
+
+</div>
+
+<ins>**Prompt 12:**</ins> Just draw this character (Template Image Used)
+
+<ins>**CHATGBT Output 12:**</ins> I understand that you want to replicate this exact character. I'll create a drawing with the specific design elements shown in this reference image. Let's get started on creating the drawing based on this.
+
+Here is the detailed full-body drawing of the Javanese-inspired archer, maintaining the design elements from the reference image. Let me know if there are any other changes you'd like to make!
+
+<div align="center">
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/GoodArcher-12.png?raw=true)
+
+</div>
+
+<ins>**Prompt 13:**</ins> back view of this character 
+
+<ins>**CHATGBT Output 13:**</ins> Here is the full-body back view of the male Javanese-inspired archer, maintaining the detailed design elements from the front view. Let me know if there are any additional adjustments or details you'd like to refine!
+<div align="center">
+
+<div align="center">
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/GoodArcher-13.png?raw=true)
+
+</div>
+
+<ins>**Prompt 14:**</ins> draw his side view
+
+<ins>**CHATGBT Output 14:**</ins> Here is the detailed full-body side view of the male Javanese-inspired archer, maintaining the intricate design elements and patterns. Let me know if there are any additional changes or details you'd like to refine!
+
+<div align="center">
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/GoodArcher-14.png?raw=true)
+
+</div>
+
+<ins>**Prompt 15:**</ins> draw this character battling the dark archer 
+
+<ins>**CHATGBT Output 15:**</ins> Here is the detailed drawing depicting the battle scene between the Javanese-inspired archer and the dark archer. If any further adjustments are needed, let me know!
+
+<div align="center">
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/GoodArcher-15.png?raw=true)
+
+</div>
+
+<ins>**Prompt 16:**</ins> (Two Template Images Used)
+
+<ins>**CHATGBT Output 16:**</ins> Here is the battle scene between the Javanese-inspired green archer and the dark-robed archer. Let me know if any adjustments are needed or if you would like to refine any details!
+
+<div align="center">
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/GoodArcher-16.png?raw=true)
+
+</div>
+
+<ins>**Prompt 17:**</ins> do it again
+
+<ins>**CHATGBT Output 17:**</ins> Here is the revised battle scene between the Javanese-inspired green archer and the dark-robed archer. Let me know if any further changes are needed or if this version aligns with your vision!
+
+<div align="center">
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/GoodArcher-17.png?raw=true)
+
+</div>
+
+<ins>**Prompt 18:**</ins> show this character lunging (Template Image Used)
+
+<ins>**CHATGBT Output 18:**</ins> Here is the drawing of the Javanese-inspired archer lunging in an action pose, maintaining the dynamic elements and original design. Let me know if any adjustments are needed!
+
+<div align="center">
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/GoodArcher-18.png?raw=true)
+
+</div>
+
+<ins>**Prompt 19:**</ins> add back his golden mask
+
+<ins>**CHATGBT Output 19:**</ins> Here is the revised version of the Javanese-inspired archer, now with the golden mask added back. Let me know if there are any other details you'd like to refine or change!
+
+<div align="center">
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/GoodArcher-19.png?raw=true)
+
+</div>
+
+<ins>**Prompt 20:**</ins> its a full face mask. also hide his eyes
+
+<ins>**CHATGBT Output 20:**</ins> Here is the revised full-body drawing of the Javanese-inspired archer, now with a full golden mask that obscures the eyes. Let me know if any additional adjustments or changes are needed!
+
+<div align="center">
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/GoodArcher-20.png?raw=true)
+
+</div>
+
+<ins>**Prompt 21:**</ins> No keep the same style as the template. (Template Image Used)
+
+<ins>**CHATGBT Output 21:**</ins> I understand you want to maintain the same style as the original template image you provided. I will adjust the drawing to closely match the original style while adding the details like the full-face golden mask. Let's work on refining this.
+
+Here is the drawing of the Javanese-inspired archer in a lunging pose, with the original style maintained and the full golden mask added. Let me know if this meets your expectations or if there are any more adjustments needed!
+
+<div align="center">
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/GoodArcher-21.png?raw=true)
+
+</div>
+
+<ins>**Prompt 22:**</ins> show the archer running
+
+<ins>**CHATGBT Output 22:**</ins> Here is the drawing of the Javanese-inspired archer in a running action pose, maintaining the original style and full-face golden mask. Let me know if you need further adjustments or additional details!
+
+<div align="center">
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/GoodArcher-22.png?raw=true)
+
+</div>
+
+<ins>**Prompt 23:**</ins> This style (Template Image Used) 
+
+<ins>**CHATGBT Output 23:**</ins> I understand that you want the running action pose to stay true to this original style. I will refine the drawing to match this exact look while depicting the character in a running pose. Let's proceed with these adjustments.
+
+Here are the images showing the Javanese-inspired archer in a running pose, styled to match the original design. Let me know if this meets your requirements or if any further adjustments are needed!
+
+<div align="center">
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/GoodArcher-23.png?raw=true)
+
+</div>
+
+<ins>**Prompt 24:**</ins> This (Template Image Used) 
+
+<ins>**CHATGBT Output 24:**</ins> It seems you want the running action pose to exactly match the style in the image you've provided. Let's proceed to refine the drawing to align with this specific style while depicting the character running.
+Here is the archer character depicted in a running pose, while maintaining the same detailed style as the original reference. Let me know if any further adjustments are needed!
+
+<div align="center">
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/GoodArcher-24.png?raw=true)
+
+</div>
+
+<ins>**Prompt 25:**</ins> draw this character jumping
+
+<ins>**CHATGBT Output 24:**</ins> Here is the full-body drawing of the Javanese-inspired archer character in a jumping action pose, maintaining the original style. Let me know if there are any further changes or details needed!
+
+<div align="center"> 
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/GoodArcher-25.png?raw=true)
+
+</div>
+
+<ins>**Prompt 26:**</ins> this character (Template Image Used)
+
+<ins>**CHATGBT Output 26:**</ins> It seems like you want the character to be depicted exactly as in the image you uploaded. Let's proceed to create an action pose of this character while preserving the specific details and style.
+
+I'll work to depict the character in a dynamic jumping pose.
+
+It seems there was an issue with generating the image. Let me make some adjustments and try again to depict the archer character in a jumping action pose while keeping all the original details intact.
+
+<div align="center"> 
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/GoodArcher-26.png?raw=true)
+
+</div>
+
+<ins>**Prompt 27:**</ins> no stay with this design  (Template Image Used)
+
+<ins>**CHATGBT Output 27:**</ins> It seems you want the character to remain consistent with the original design, retaining all the specific details and visual elements. I'll work to ensure that the jumping action pose adheres to this exact style and design.
+
+Let's proceed with creating a new drawing that keeps the character's original design intact.
+
+<div align="center"> 
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/GoodArcher-27.png?raw=true)
+
+</div>
+
+<ins>**Prompt 28:**</ins> Don't add the extra stuff
+
+<ins>**CHATGBT Output 28:**</ins> Here's the updated version of the character in a jumping action pose, keeping the original style and details without any extra elements. Let me know if there's anything else you need!
+
+Let's proceed with creating a new drawing that keeps the character's original design intact.
+
+<div align="center"> 
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/GoodArcher-28.png?raw=true)
+
+</div>
+
+<ins>**Prompt 29:**</ins> (Template Image Used)
+
+<ins>**CHATGBT Output 29:**</ins> I see you've uploaded the original image again. Let's refine the drawing to fully align with this character's original design. I'll make sure the updated version matches this style precisely.
+
+<div align="center"> 
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/GoodArcher-29.png?raw=true)
+
+</div>
+
+<ins>**Prompt 30:**</ins> (Template Image Used) Show this character shooting an arrow. Don't make any changes
+
+<ins>**CHATGBT Output 30:**</ins> Here's the image of the Javanese-inspired archer shooting an arrow in a dynamic, focused stance, maintaining the original design style and details.
+
+<div align="center"> 
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/GoodArcher-30.png?raw=true)
+
+</div>
+
+<ins>**Prompt 31:**</ins> (Template Image Used) No i mean this character.
+
+<ins>**CHATGBT Output 31:**</ins> It seems you want to keep the exact style and design of the character in the image you've shared. I can recreate this character shooting an arrow while preserving every detail as in this reference. Let me get started on it!
+
+Here is the drawing of the character in a dynamic pose, shooting an arrow while keeping the original design and style intact. Let me know if you need any more changes or additions!
+
+<div align="center"> 
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/GoodArcher-31.png?raw=true)
+
+</div>
+
+<ins>**Prompt 32:**</ins> (Template Image Used) 
+
+<ins>**CHATGBT Output 32:**</ins> Let's proceed with showing this character shooting an arrow in a dynamic pose. I'll recreate this with the style and details kept consistent. Stay tuned for the final output.
+
+Here is the full-body drawing of the archer in a dynamic shooting stance, maintaining the style and intricate details of the original character.
+
+<div align="center"> 
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/GoodArcher-32.png?raw=true)
+
+</div>
+
+
+<ins>**Prompt 33:**</ins> gosh just keep the hood on the head. its just a golden face mask
+
+<ins>**CHATGBT Output 33:**</ins> Got it! You want the character to have a hood with a golden face mask underneath, while maintaining the original style. I’ll make sure to keep the hood intact and only adjust the face mask. Give me a moment to correct that.
+
+Here is the full-body drawing of the archer in a dynamic shooting stance, maintaining the style and intricate details of the original character.
+
+Here's the updated image of the character, maintaining the original style with the golden face mask visible beneath the hood. The overall details have been preserved to keep the essence of the character intact.
+
+<div align="center"> 
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/GoodArcher-33.png?raw=true)
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 

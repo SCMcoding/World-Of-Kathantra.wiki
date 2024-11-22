@@ -300,7 +300,9 @@ Below, I’ve included several generations used in this collaborative effort to 
 <ins>**CHATGBT Output 2:**</ins> Here is the green, Javanese-inspired "good version" of the dark archer character, with intricate details and ornate designs. Let me know if you need any further adjustments or additions!
 
 <div align="center">
+
 ![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/GoodArcher-2.png?raw=true)
+
 </div>
 
 <ins>**Prompt 3:**</ins> He is a male archer. also cover the face with a helmet.
@@ -308,6 +310,51 @@ Below, I’ve included several generations used in this collaborative effort to 
 <ins>**CHATGBT Output 3:**</ins> Here is the full-body drawing of the male "good version" of the dark archer, incorporating Javanese-inspired elements and a helmet. Let me know if there are any additional refinements or further details you'd like to add!
 
 <div align="center">
+
 ![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/GoodArcher-3.png?raw=true)
+
 </div>
+
+<ins>**Prompt 4:**</ins> do it again 'try again
+
+<ins>**CHATGBT Output 4:**</ins> Here is the updated drawing of the male "good version" of the dark archer, incorporating Javanese-inspired elements and a helmet. Let me know if this matches your vision or if there are any additional changes you'd like to make!
+
+<div align="center">
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/GoodArcher-4.png?raw=true)
+
+</div>
+
+
+
+<ins>**Prompt 5:**</ins> do not cut out anything in the image. 
+
+<ins>**CHATGBT Output 5:**</ins> Here is the full-body drawing of the male "good version" of the dark archer, complete with Javanese-inspired elements, a helmet, and no parts cut out. Let me know if this fits your vision or if there are any further details you'd like to adjust!
+
+<div align="center">
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/GoodArcher-5.png?raw=true)
+
+</div>
+
+<ins>**Prompt 6:**</ins> try again
+
+<ins>**CHATGBT Output 6:**</ins> Here is the updated full-body drawing of the male "good version" of the dark archer, incorporating Javanese-inspired elements. Let me know if this aligns with your vision or if any additional changes are needed!
+
+<div align="center">
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/GoodArcher-6.png?raw=true)
+
+</div>
+
+<ins>**Prompt 7:**</ins> try again
+
+<ins>**CHATGBT Output 7:**</ins> Here is the detailed, full-body drawing of the male Javanese-inspired archer in green robes with ornate gold accents, incorporating traditional patterns and motifs. Let me know if any further adjustments are needed!
+
+<div align="center">
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/GoodArcher-7.png?raw=true)
+
+</div>
+
 

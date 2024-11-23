@@ -1,5 +1,15 @@
-The primary objective of this game is to encourage exploration and discovery, immersing players in the unknown world around them. Players assume the role of a character with no prior knowledge of their backstory or the world's history. Instead of being given direct explanations, players are motivated to uncover the narrative by exploring the map. As they navigate the environment, they can discover items that reveal hints and details about the world, which can be stored in their inventory and used strategically later in the game.
 
-The game features a unique "Experience System," which serves multiple purposes: it functions as a health bar, currency, and energy reserve. Players can use experience points to purchase items that may prove valuable later in their journey. The system also governs combat mechanics, with each move consuming a portion of the player's experience points. Experience points are earned by completing tasks and discovering items, adding a layer of strategy to resource management.
+## Objective
+The primary goal of Kathantra is to explore and uncover the mysteries of the world. Players assume the role of a character who begins with little knowledge of their backstory or the world's history. The game encourages exploration, allowing players to discover and piece together the narrative through their own journey.
 
-However, running out of experience points comes with dire consequences—without them, players will perish in the game. This dynamic creates a balance between risk and reward, pushing players to make thoughtful decisions as they uncover the secrets of the game's world.
+## Exploration and Inventory:
+As players navigate the map, they will find items that provide valuable hints and information about the world around them. These items can be stored in the inventory and utilized later in the game when necessary. This system empowers players to explore at their own pace while rewarding their curiosity and attention to detail.
+
+## Experience System:
+The game introduces an experience system that serves multiple purposes:
+
+Health System: Experience points represent the player's life force. If these points are fully depleted, the player perishes within the game world.
+Currency System: Experience points can be used to purchase items or abilities that may prove useful later in the journey.
+Energy System: During combat scenes, moves and actions consume a portion of experience points. Strategic management of these points is crucial for survival.
+Earning and Using Experience Points
+Players can earn experience points by completing tasks, discovering items, and progressing through the game. Each action, particularly in combat, costs experience points, adding a layer of strategy to every move

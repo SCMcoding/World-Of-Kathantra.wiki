@@ -1,6 +1,22 @@
 
 The world of Kathantra introduces a mix of returning characters from The Archer’s Journey alongside new, game-exclusive figures and supporting characters from the Parallel Timeline Arc.
 
+
+<div align="center">
+
+## Kunti and Karna 
+
+![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Kunti_Karna_Goodbye-min.png?raw=true)
+
+</div>
+
+
+
+
+Kunti is Karna’s older brother, a protective and caring figure who plays a vital role in his life. Though he often comes across as stern and serious, his actions are driven by a deep concern for Karna's well-being. Growing up in poverty, Kunti has taken on the responsibility of keeping their family afloat, working tirelessly to provide for them. Despite the challenges he faces, Kunti never loses sight of his love for Karna, encouraging him to understand the weight of their shared responsibilities while guiding him to become stronger. His quiet acts of kindness and unwavering support make him a source of comfort and inspiration for Karna, always standing by him as both a mentor and a brother. As the closest support character to the player, Kunti's bond with Karna is a cornerstone of their journey.
+
+
+
 <div align="center">
 
 ## Nagakara The Heavenly Dragon 

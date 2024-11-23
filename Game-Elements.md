@@ -9,7 +9,11 @@ As players navigate the map, they will find items that provide valuable hints an
 The game introduces an experience system that serves multiple purposes:
 
 Health System: Experience points represent the player's life force. If these points are fully depleted, the player perishes within the game world.
-Currency System: Experience points can be used to purchase items or abilities that may prove useful later in the journey.
-Energy System: During combat scenes, moves and actions consume a portion of experience points. Strategic management of these points is crucial for survival.
-Earning and Using Experience Points
-Players can earn experience points by completing tasks, discovering items, and progressing through the game. Each action, particularly in combat, costs experience points, adding a layer of strategy to every move
+* Currency System: Experience points can be used to purchase items or abilities that may prove useful later in the journey.
+* Energy System: During combat scenes, moves and actions consume a portion of experience points. Strategic management of these points is crucial for survival.
+* Earning and Using Experience Points
+* Players can earn experience points by completing tasks, discovering items, and progressing through the game. Each action, particularly in combat, costs experience points, adding a layer of strategy to every move
+
+## Beta Testing Phase:
+
+The game is currently in its beta testing phase, allowing players to experience and explore its features while we continue refining and implementing additional content. We welcome everyone to play and provide feedback during this exciting stage of development. For the latest updates and detailed information, please visit the official development log page.

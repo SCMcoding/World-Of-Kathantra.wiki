@@ -8,7 +8,7 @@ As players navigate the map, they will find items that provide valuable hints an
 ## Experience System:
 The game introduces an experience system that serves multiple purposes:
 
-Health System: Experience points represent the player's life force. If these points are fully depleted, the player perishes within the game world.
+* Health System: Experience points represent the player's life force. If these points are fully depleted, the player perishes within the game world.
 * Currency System: Experience points can be used to purchase items or abilities that may prove useful later in the journey.
 * Energy System: During combat scenes, moves and actions consume a portion of experience points. Strategic management of these points is crucial for survival.
 * Earning and Using Experience Points

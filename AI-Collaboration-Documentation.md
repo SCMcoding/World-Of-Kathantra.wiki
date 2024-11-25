@@ -416,7 +416,7 @@ Here is the detailed full-body drawing of the Javanese-inspired archer, maintain
 </div>
 
 
-_The following image **(Output 14)** showcases the AI’s successful execution of generating a back view of the character. Through various prompts and refinements, I achieved a result that aligns well with the intended design. I believe this success is largely attributed to the simplicity and structure of the character's outfit, which provided clear guidelines for the AI to follow._
+_The following image **(Output 13)** showcases the AI’s successful execution of generating a back view of the character. Through various prompts and refinements, I achieved a result that aligns well with the intended design. I believe this success is largely attributed to the simplicity and structure of the character's outfit, which provided clear guidelines for the AI to follow._
 
 _However, as I continue generating different images, I’ve noticed a recurring challenge: maintaining consistency, especially in facial details. Even though the character wears a mask, the AI occasionally introduces subtle changes that can go unnoticed at first glance. In contrast, the AI handled his dark counterpart, Narkas Killian, with greater ease. His simple design and hooded face minimized opportunities for inconsistency._
 
@@ -432,6 +432,8 @@ _Ultimately, the back view of this character proved to be a valuable asset, as i
 ![](https://github.com/SCMcoding/World-Of-Kathantra/blob/master/Wiki%20Content/GoodArcher-13.png?raw=true)
 
 </div>
+
+________________________________________________________________________________________________________
 
 <ins>**Prompt 14:**</ins> draw his side view
 

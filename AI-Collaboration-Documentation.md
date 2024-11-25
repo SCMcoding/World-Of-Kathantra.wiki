@@ -1,5 +1,32 @@
 Throughout my game development phase, the use of AI as a collaborative partner has been a driving force in my game’s production. AI is a rapidly advancing technology that is reshaping our view of entertainment. However, it is easy to misuse AI by generating content without an original idea behind it. Therefore, I decided to document all the actions I took throughout the course of my game’s development and how it has evolved into what it is today.
 
+
+___________________________________________________________________________________________________________________________________________________
+
+How AI Enhanced My Process
+
+## Expanding My Vision:
+As the creator, I provided the original worldbuilding template, laying the foundation for World of Kathantra. AI became a collaborator, working within the framework of my vision. It helped generate ideas that aligned seamlessly with the lore I established, fleshing out character arcs, deepening the plot, and adding nuances that complemented the narrative I had envisioned.
+
+## Streamlining Development:
+By leveraging AI for tasks like refining text, generating variations of dialogue, and expanding details, I streamlined the development process. This freed me to focus on the heart of the story—designing engaging gameplay and refining the overarching narrative—without getting bogged down in repetitive tasks.
+
+## Preserving Authenticity:
+Throughout the process, I ensured AI served as a supportive assistant, not the creator. Every output, whether a dialogue suggestion or a plot detail, was reviewed, shaped, and molded by me. This ensured the final product remained deeply personal and true to the story I wanted to tell, with AI enhancing rather than replacing my creative vision.
+
+
+
+
+
+
+__________________________________________________________________________________________________________________________________________________
+
+
+
+
+
+
+
 <ins>**Developing the Story:**</ins>
 
 When I began developing the interactive story for the game, I started with an original script. Below is the initial version of that script, showing what the story looked like before integrating it with AI.

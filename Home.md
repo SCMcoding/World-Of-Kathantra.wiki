@@ -2,6 +2,8 @@
 
 [World of Kathanra](https://eriol-earthart.itch.io/world-of-kathanra)
 
+@ Samuel Cheung
+
 Kathantra is a text-based adventure game developed with Twine. Set in a parallel timeline to our Javanese shadow puppet production, The Archer’s Journey, this immersive story places you in the shoes of Karna, a traveler in the enigmatic Springstar Village.
 
 As you uncover clues and unravel the mysteries of this world, you’ll gain insights from Karna’s perspective and piece together the dark secret behind the creation of this parallel universe. A mysterious girl named Kara summons you to this world, seeking your help to stop a dark archer named Narkas Killian, who threatens to destroy reality with his time-bending crusade.
